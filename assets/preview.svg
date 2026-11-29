@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="470" viewBox="0 0 820 470" role="img" aria-label="Inbox Unsubscriber running in Terminal: it lists newsletter senders, asks which to keep, and unsubscribes after you type YES">
+  <rect width="820" height="470" rx="12" fill="#1e1f24"/>
+  <rect width="820" height="36" rx="12" fill="#2b2d33"/>
+  <rect y="24" width="820" height="12" fill="#2b2d33"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+  <text x="410" y="23" text-anchor="middle" font-family="-apple-system,Helvetica,Arial,sans-serif" font-size="13" fill="#9a9ca3">Start Unsubscriber</text>
+  <g font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e6e6e6">
+    <text x="24" y="70" fill="#7fd1b9">STEP 1 of 4: Check your email</text>
+    <text x="24" y="94">I found 27 senders you can unsubscribe from:</text>
+    <text x="40" y="120"><tspan fill="#9a9ca3">1.</tspan> deals@store-example.com   <tspan fill="#9a9ca3">(24 emails, one-click)</tspan></text>
+    <text x="40" y="142"><tspan fill="#9a9ca3">2.</tspan> news@bank-example.com     <tspan fill="#9a9ca3">(12 emails, email)</tspan></text>
+    <text x="40" y="164"><tspan fill="#9a9ca3">3.</tspan> hello@brand-example.com   <tspan fill="#9a9ca3">(9 emails, link only)</tspan></text>
+    <text x="40" y="186" fill="#9a9ca3">...</text>
+    <text x="24" y="220" fill="#7fd1b9">STEP 2 of 4: Choose</text>
+    <text x="24" y="244">Type K or R, then press Return: <tspan fill="#f5c26b">k</tspan></text>
+    <text x="24" y="268">Type the numbers to KEEP (for example: 2, 5, 7-9): <tspan fill="#f5c26b">2</tspan></text>
+    <text x="24" y="302" fill="#7fd1b9">STEP 3 of 4: Check the list</text>
+    <text x="24" y="326">You'll be UNSUBSCRIBED from 26 senders.</text>
+    <text x="24" y="350">Type YES to unsubscribe, or press Return to stop: <tspan fill="#f5c26b">yes</tspan></text>
+    <text x="24" y="384" fill="#7fd1b9">STEP 4 of 4: Unsubscribing...</text>
+    <text x="40" y="408"><tspan fill="#7fd1b9">Unsubscribed:</tspan> deals@store-example.com</text>
+    <text x="24" y="442">Done. <tspan fill="#7fd1b9">26 unsubscribed in total.</tspan></text>
+  </g>
+</svg>

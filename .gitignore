@@ -1,0 +1,7 @@
+credentials.json
+token.json
+keep.txt
+unsubscribe-log.json
+__pycache__/
+.venv/
+client_secret*.json
